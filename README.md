@@ -33,14 +33,16 @@ Inspired by tactical displays from Battlestar Galactica and The Expanse, the int
 
 ## 📋 Features
 
-### Phase 1: Mexico Demo (Week 1) ✓
+### Phase 1: Mexico Demo (Week 1) ✅ COMPLETE
 - [x] Project scaffolding with Next.js 16 + Bun + InstantDB
 - [x] Spaceship command center UI theme
 - [x] InstantDB schema for OKRs, key results, reflections
-- [ ] Reflection board (sticky notes, voting)
-- [ ] OKR creation workflow
-- [ ] Visual tactical board display
-- [ ] Export view for presentations
+- [x] Reflection board (activity timeline with notes)
+- [x] OKR creation workflow (full multi-step form)
+- [x] Visual tactical board display (with live countdowns)
+- [x] OKR detail views with inline editing
+- [x] Health status auto-calculation
+- [x] Deployed to okr.surf with Cloudflare Access
 
 ### Phase 2: Living System (Weeks 2-4)
 - [ ] Real-time collaboration with presence
@@ -187,7 +189,7 @@ NEXT_PUBLIC_INSTANT_APP_ID=your_app_id_here
 This is the 7th product in the Quarterly Systems ecosystem.
 
 **Website**: https://quarterly.systems
-**Domain** (planned): okr.quarterly.systems
+**Live App**: https://okr.surf (Cloudflare Access protected)
 **Company**: a K5M company
 
 ## 📄 License
@@ -196,6 +198,7 @@ Private - Part of Quarterly Systems ecosystem
 
 ---
 
-**Status**: 🚧 In Development - Phase 1 (Mexico Demo)
+**Status**: ✅ Live - Phase 1 Complete, Moving to Phase 2
 **Team Size**: ~8 people
 **Started**: October 2025
+**Deployed**: https://okr.surf

@@ -16,8 +16,8 @@ This file provides guidance to Claude Code when working on the OKR Dashboard pro
 - **Icons**: Lucide React
 - **Animations**: Framer Motion
 - **Charts**: Recharts
-- **Deploy**: Cloudflare Pages or Vercel
-- **Domain**: okr.quarterly.systems
+- **Deploy**: Cloudflare Pages (auto-deploy on push to main)
+- **Domain**: okr.surf (Cloudflare Access protected)
 
 ## Quick Start
 
